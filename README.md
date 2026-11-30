@@ -21,6 +21,10 @@ npx expo start --web   # vista rápida en el navegador (sin cámara real ni comp
 
 Para usarla en un teléfono con cámara y compras se necesita una *development build*. Consulta **docs/PUBLICAR.md**.
 
+## Publicar en GitHub
+
+Con GitHub tienes el código guardado y una versión web gratis en GitHub Pages, que se usa desde el celular con la cámara. La guía está en **docs/GITHUB.md**.
+
 ## Dónde está cada cosa
 
 | Archivo | Qué contiene |
